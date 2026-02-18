@@ -21,3 +21,16 @@ console.log(anotherObj.answer);
 console.log(anotherObj.live);
 console.log(myObject);
 console.log(anotherObj.action());
+// for loop
+const band = {
+  vocals: "kirabo annet",
+  guitar: "kk aa",
+  bass: "mm kirabo",
+  drums: "kiki aia",
+};
+console.log(Object.keys(band));
+console.log(Object.values(band));
+
+for (let job in band) {
+  console.log(band[job]);
+}
